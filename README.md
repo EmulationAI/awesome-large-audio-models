@@ -121,6 +121,7 @@ A curated list of awesome large AI models in audio signal processing, inspired b
 
 ## Audio Reasoning and Reinforcement Learning
 
+**Qwen-Audio-Jev: A Unified Interface for Audio Decisions** [2026].<br>*Daren Chen, Guoguo Chen, Peixin Chen, et al.*<br>[[PDF](https://arxiv.org/pdf/2610.21614)][[Github](https://github.com/QwenAudio/Qwen-Audio-Jev)]<br>
 **Reinforcement Learning with Evolving Rubrics as Rewards for Audio Reasoning** [2026].<br>*Fangxu Yu, Tao Feng, Dehai Min, Zinan Lin, Weijia Xu, Michael Xu, Philip S. Yu, Ge Liu, Tianyi Zhou*<br>[[PDF](https://arxiv.org/abs/2608.02831)][[Project](https://audiorubrics.github.io)]<br>
 **SoundMind: RL-Incentivized Logic Reasoning for Audio-Language Models** [2025].<br>*Xingjian Diao, Chunhui Zhang, Keyi Kong, Weiyi Wu, Chiyu Ma, Zhongyu Ouyang, Peijun Qing, Soroush Vosoughi, Jiang Gui*<br>[[PDF](https://arxiv.org/abs/2506.12935)][[Github](https://github.com/xid32/SoundMind)]<br>
 **Omni-R1: Do You Really Need Audio to Fine-Tune Your Audio LLM?** [2025].<br>*Andrew Rouditchenko, Saurabhchand Bhati, Edson Araujo, Samuel Thomas, Hilde Kuehne, Rogerio Feris, James Glass*<br>[[PDF](https://arxiv.org/abs/2505.09439)]<br>
