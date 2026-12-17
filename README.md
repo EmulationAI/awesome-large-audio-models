@@ -117,6 +117,7 @@ A curated list of awesome large AI models in audio signal processing, inspired b
 - [StoryRoute](https://storyroute.netlify.app) - GPS-triggered LLM story generation synthesized via a large TTS model into real-time audio narration as users walk through any city<br>
 - [AnveVoice](https://anvevoice.app) - Voice AI for real-time website interaction using audio models. Sub-700ms STT-to-action, 50+ languages, real DOM actions. MIT-0 license.
 - [CallRec](https://github.com/RevolutionLA/call-recording-archive) - Fully offline archive for phone-call recordings: SenseVoice ASR + CAM++ voiceprint diarization + local LLM summaries + knowledge graph.<br>
+- [Magic Hour AI Voice Generator](https://magichour.ai/products/ai-voice-generator) - Browser-based AI text-to-speech and [voice cloning](https://magichour.ai/products/ai-voice-cloner) platform with an [API](https://docs.magichour.ai/api-reference/audio-projects/ai-voice-generator) for generating natural voiceovers and speech workflows.<br>
 <br>
 
 ## Audio Reasoning and Reinforcement Learning
