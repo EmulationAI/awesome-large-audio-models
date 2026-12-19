@@ -178,6 +178,7 @@ A curated list of awesome large AI models in audio signal processing, inspired b
 | JamendoMaxCaps | JamendoMaxCaps: A Large-Scale Music-caption Dataset with Imputed Metadata | 25356 Hours, 362238 Songs | [Download](https://huggingface.co/datasets/amaai-lab/JamendoMaxCaps) |
 | MusicBench | Mustango: Toward Controllable Text-to-Music Generation | 53168 Tracks | [Download](https://huggingface.co/datasets/amaai-lab/MusicBench) |
 | XIM Audio | XIM Audio catalogue: licensed music production data for AI training (stems printed from the producer's DAW session, DAW sessions, MIDI; datasheet DOI 10.5281/zenodo.23883162) | 3923 songs as 98246 stems, 9466 DAW sessions, 287350 MIDI files | [Licensed on request](https://ximaudio.com/data) |
+| Live Dubbing Benchmark | Multi-Speaker Live Video Dubbing Benchmark: 8 two-speaker interview/drama clips plus 1 solo clip evaluated across 4 live speech translation systems with 90 original/dubbed MP3s, raw JSON alignment logs, and CC-BY 3.0 source attributions (DOI 10.5281/zenodo.25409069) | 90 MP3 files (45 full + 45 excerpts), CC-BY-4.0 | [GitHub](https://github.com/croondottv/live-dubbing-benchmark) / [Hugging Face](https://huggingface.co/datasets/Naoki0513/live-dubbing-benchmark) / [Zenodo](https://doi.org/10.5281/zenodo.25409069) |
 
 
 # Citation
