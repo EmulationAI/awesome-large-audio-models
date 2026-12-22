@@ -197,4 +197,4 @@ If you find the listing and survey useful for your work, please cite the paper:
 ## AI Model Catalogs
 
 - [AI Models Catalog](https://github.com/i-need-token/ai-models) - Structured catalog of 4,587+ AI models across 95 providers. Includes 118 audio input models and 34 audio output models with pricing and capabilities. Interactive catalog: https://i-need-token.github.io/ai-models/
-
+- [Voice Agent Benchmark Landscape](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) - MIT/CC0 source-audited catalog of 16 public speech, ASR, diarization, meeting-transcription, and voice-agent benchmarks with a zero-dependency Node CLI validator and archived Zenodo DOI (https://doi.org/10.5281/zenodo.22227265).
