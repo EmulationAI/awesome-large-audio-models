@@ -178,6 +178,7 @@ A curated list of awesome large AI models in audio signal processing, inspired b
 | JamendoMaxCaps | JamendoMaxCaps: A Large-Scale Music-caption Dataset with Imputed Metadata | 25356 Hours, 362238 Songs | [Download](https://huggingface.co/datasets/amaai-lab/JamendoMaxCaps) |
 | MusicBench | Mustango: Toward Controllable Text-to-Music Generation | 53168 Tracks | [Download](https://huggingface.co/datasets/amaai-lab/MusicBench) |
 | XIM Audio | XIM Audio catalogue: licensed music production data for AI training (stems printed from the producer's DAW session, DAW sessions, MIDI; datasheet DOI 10.5281/zenodo.23883162) | 3923 songs as 98246 stems, 9466 DAW sessions, 287350 MIDI files | [Licensed on request](https://ximaudio.com/data) |
+| SunoPull Provenance Benchmark | SunoPull Research: Cryptographic Co-Creation Provenance & Spectral Artifact Benchmark for Hybrid Human-AI Music (v1.1; Zenodo DOI 10.5281/zenodo.25472052) | 52 tracks (spectral metrics, LUFS/True Peak, shimmer & Ed25519 provenance traces) | [Hugging Face](https://huggingface.co/datasets/cherryyan/sunopull-provenance-benchmark) / [GitHub](https://github.com/cherryyan1987/sunopull-provenance-benchmark) |
 
 
 # Citation
